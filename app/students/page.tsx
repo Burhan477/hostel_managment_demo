@@ -11,7 +11,9 @@ import {
   Users, Search, Filter, Plus, Download, Upload, Eye, Edit, CreditCard,
   BedDouble, LogOut, Printer, X, ChevronLeft, ChevronRight,
   Check, Phone, Mail, MapPin, GraduationCap, Calendar, User,
-  AlertCircle, Clock, FileText, Camera, CheckCircle2, XCircle
+  AlertCircle, Clock, FileText, Camera, CheckCircle2, XCircle,
+  MessageSquare,
+  UserCheck
 } from "lucide-react";
 import type { Student } from "@/lib/types";
 import {
